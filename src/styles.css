@@ -207,7 +207,69 @@
   transform: translateY(0);
 }
 
+/* Creative opening: finite entrances, no content hidden behind an observer. */
+.creative-hero-wash {
+  background: radial-gradient(ellipse at 85% 35%, color-mix(in oklab, var(--primary) 15%, transparent), transparent 55%),
+    linear-gradient(180deg, transparent 60%, var(--background));
+}
+
+.hero-display {
+  font-size: clamp(2.7rem, 5.7vw, 5.3rem);
+  line-height: 1.02;
+  letter-spacing: -0.06em;
+  overflow-wrap: break-word;
+}
+
+.hero-title-accent {
+  font-size: 0.87em;
+}
+
+.hero-outline-type {
+  color: transparent;
+  -webkit-text-stroke: 1px color-mix(in oklab, var(--primary) 50%, transparent);
+}
+
+.hero-art-frame {
+  transform: rotate(-4deg);
+  box-shadow: var(--shadow-signal);
+  transition: transform 0.5s ease;
+}
+
+@media (hover: hover) {
+  .hero-art-frame:hover {
+    transform: rotate(0deg) translateY(-5px);
+  }
+}
+
+.hero-enter {
+  animation: creative-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.hero-enter:nth-child(2) { animation-delay: 0.12s; }
+.hero-enter:nth-child(3) { animation-delay: 0.24s; }
+.hero-enter:nth-child(4) { animation-delay: 0.34s; }
+.hero-enter:nth-child(5) { animation-delay: 0.42s; }
+
+.hero-visual-enter {
+  animation: creative-art 1.15s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@keyframes creative-rise {
+  from { opacity: 0; transform: translateY(35px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes creative-art {
+  from { opacity: 0; transform: translateY(45px) rotate(6deg) scale(0.94); }
+  to { opacity: 1; transform: translateY(0) rotate(0) scale(1); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .hero-enter,
+  .hero-visual-enter {
+    animation: none;
+  }
+
   .reveal {
     opacity: 1;
     transform: none;
