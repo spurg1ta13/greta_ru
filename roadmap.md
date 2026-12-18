@@ -4,3 +4,5 @@
 
 - [x] Bold creative opening: typography, composition and finite entrance animations
 - [x] Opening background video: generated, optimized and verified with pause/play and reduced-motion support
+
+- [x] Add and verify bilingual internal business systems article, SEO metadata, sitemap and LLM listing

@@ -48,6 +48,7 @@ export const Route = createFileRoute("/blog/$slug")({
                 dateModified: post.datePublished,
                 inLanguage: ["en", "el"],
                 keywords: post.tags.join(", "),
+                ...(post.sources ? { citation: post.sources.map((source) => source.url) } : {}),
                 author: {
                   "@type": "Person",
                   "@id": "https://gretagreta.eu/#greta",
@@ -149,11 +150,27 @@ function BlogPost() {
               ))}
             </dl>
           </section>
+          {post.sources?.length ? (
+            <section>
+              <h2 className="text-2xl font-semibold text-foreground">
+                {language === "el" ? "Πηγές και περαιτέρω ανάγνωση" : "Sources and further reading"}
+              </h2>
+              <ul className="mt-3 list-disc space-y-2 pl-5">
+                {post.sources.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">
+                      {source.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
         </div>
       </article>
 
       <aside className="mt-16 rounded-lg border border-border bg-card p-6">
-        <p className="text-foreground">{u.cta}</p>
+        <p className="text-foreground">{post.cta ?? u.cta}</p>
         <Link to="/" hash="contact" className="mt-3 inline-block font-mono text-xs uppercase tracking-[0.2em] text-primary">
           {u.contact}
         </Link>

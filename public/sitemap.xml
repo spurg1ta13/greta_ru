@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://gretagreta.eu/blog</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,6 +32,12 @@
   <url>
     <loc>https://gretagreta.eu/blog/gdpr-requirements-websites-greece</loc>
     <lastmod>2026-10-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gretagreta.eu/blog/internal-business-systems-teamwork-client-data-security</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

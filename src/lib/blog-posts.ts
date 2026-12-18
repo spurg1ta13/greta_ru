@@ -9,9 +9,134 @@ export type BlogPost = {
   summary: string;
   sections: BlogSection[];
   faq: { q: string; a: string }[];
+  sources?: { title: string; url: string }[];
+  cta?: string;
 };
 
 export const blogPosts: BlogPost[] = [
+{
+  "slug": "internal-business-systems-teamwork-client-data-security",
+  "title": "How Internal Business Systems Improve Teamwork and Protect Client Data",
+  "description": "How a custom internal business system connects CRM, tasks and secure document storage to improve team collaboration and protect client information.",
+  "datePublished": "2026-12-18",
+  "readMinutes": 7,
+  "tags": [
+    "Internal Business Systems",
+    "Team Collaboration",
+    "CRM",
+    "Client Data Security",
+    "Document Management"
+  ],
+  "summary": "An internal business system gives your team one shared place for client records, tasks and documents. With clear ownership, role-based access and tested security controls, it can reduce scattered work and help protect client information — without giving everyone access to everything.",
+  "cta": "Need an internal business system, a custom CRM or secure document storage for your team?",
+  "sources": [
+    {
+      "title": "OWASP — Authorization Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+    },
+    {
+      "title": "EU General Data Protection Regulation — official text",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+    },
+    {
+      "title": "GDPR Article 32 — security of processing commentary",
+      "url": "https://www.gdprcommentary.eu/article-32-gdpr-security-of-processing/"
+    }
+  ],
+  "sections": [
+    {
+      "h": "One shared workspace, not another place to lose information",
+      "p": [
+        "A client asks for an update. The sales colleague has the latest email, the project manager has a spreadsheet, and the document someone needs is attached to an old chat. Nobody is necessarily doing anything wrong — but the information is scattered.",
+        "An internal business system is a private application built around how a company works. It can connect client relationships, project tasks, approvals and documents in one workspace. The aim is not to add more software: it is to make the next action, the responsible person and the current information easier to find."
+      ]
+    },
+    {
+      "h": "How an internal system makes teamwork easier",
+      "list": [
+        "A shared client record — authorised colleagues see the relevant contacts, agreed requirements and current status without reconstructing the story from separate inboxes.",
+        "Clear task ownership — each task has an owner, a due date and a status, so handovers do not depend on someone remembering to send a message.",
+        "Consistent workflows — enquiries, approvals and delivery follow agreed steps rather than different processes in every department.",
+        "Current documents — version history and approval states help people recognise the right file before sending it to a client.",
+        "Useful notifications — reminders point to a specific task or decision instead of creating another stream of disconnected messages."
+      ]
+    },
+    {
+      "h": "CRM and document storage: connected, but not open to everyone",
+      "p": [
+        "A custom CRM can link a client to active projects, follow-up tasks and relevant documents. This makes the workspace useful across sales, operations and support while keeping different responsibilities separate.",
+        "For example, a sales colleague may need contact details and proposal status, an operations colleague may need delivery instructions, and a finance colleague may need billing records. This is an illustrative workflow, not a claim about a particular client. Access should match the work each person is authorised to do.",
+        "A secure document vault adds controlled viewing, version management and traceable actions. Restricting downloads can reduce casual copying, but it cannot prevent screenshots or information being copied by an authorised viewer. It must complement access controls, not replace them."
+      ]
+    },
+    {
+      "h": "Client information security starts with permissions",
+      "p": [
+        "A login screen alone does not make a system secure. Authentication identifies the person; authorisation decides which records and actions that person may access. OWASP recommends least privilege, denying access by default and validating permissions on every request."
+      ],
+      "list": [
+        "Individual accounts and multi-factor authentication, especially for privileged access — avoid shared passwords.",
+        "Role-based and record-level permissions — restrict viewing, editing, exporting and deleting separately where the workflow requires it.",
+        "Server-enforced checks — hiding a button is not protection; the system must reject unauthorised requests directly.",
+        "Prompt offboarding — revoke access when someone leaves or changes responsibility, and review permissions periodically.",
+        "Protected connections, appropriate encryption and tested recovery — choose controls according to the sensitivity and risk of the information.",
+        "Proportionate activity logs — record relevant access and changes without collecting unnecessary personal data or secrets."
+      ]
+    },
+    {
+      "h": "Privacy is part of the workflow, not a checkbox",
+      "p": [
+        "For businesses processing personal data in the EU, including Greece, the GDPR requires appropriate safeguards. Article 32 calls for security appropriate to the risk, including confidentiality, availability, recovery and regular evaluation of security measures as appropriate.",
+        "In practice, decide why each field is needed, who may use it, how long it should be retained and how access, correction or deletion requests will be handled. Do not collect sensitive information just because a form can hold it.",
+        "An internal system can support these processes, but software does not automatically make a business GDPR-compliant. Legal bases, retention obligations, staff practices and supplier agreements also need assessment. This article offers practical product guidance, not legal advice."
+      ]
+    },
+    {
+      "h": "Start with one real workflow and measure the difference",
+      "p": [
+        "Before commissioning a large platform, map one repeated process: for example, enquiry to proposal to delivery. Identify where work stalls, where people re-enter data and where confidential files leave controlled channels.",
+        "Then choose the smallest useful scope: client records, assigned tasks, a document area and the permissions needed for that process. Existing business software may be sufficient; a custom system is most useful when your workflow, access rules or integrations do not fit standard tools."
+      ],
+      "list": [
+        "Agree roles, acceptance criteria and retention rules before development.",
+        "Pilot with a small group using realistic but non-sensitive test data.",
+        "Test allowed and forbidden actions for each role, including direct requests and exports.",
+        "Check document versions, notifications, accessibility and behaviour on the devices the team uses.",
+        "Test backup restoration and access removal; repeat security and regression checks after relevant changes.",
+        "Measure handover time, duplicate entry, missed tasks and time spent finding documents before and after the pilot — do not assume a percentage improvement."
+      ]
+    },
+    {
+      "h": "Build around people, then protect what they need",
+      "p": [
+        "The strongest internal systems make everyday work clearer while keeping access deliberately limited. A team member should know what needs doing next and see the information needed to do it — not every client record in the company.",
+        "Greta combines product requirements, AI-assisted development and ISTQB-certified QA experience to build and test practical business tools. If your team is working around scattered records or insecure document sharing, start with the workflow and the risks, then design the system around them."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is an internal business system?",
+      "a": "It is a private application for a company’s operational workflows, such as client records, tasks, approvals and document management. It connects the work while limiting access to authorised people."
+    },
+    {
+      "q": "How can a custom CRM improve team collaboration?",
+      "a": "It gives authorised colleagues a shared client history, clear task ownership and current project status. This can reduce repeated data entry and make handovers easier, provided the team keeps records up to date."
+    },
+    {
+      "q": "Does centralising client data automatically make it safer?",
+      "a": "No. Centralisation also concentrates risk. It needs least-privilege permissions, multi-factor authentication where appropriate, server-enforced access checks, protected backups and regular testing."
+    },
+    {
+      "q": "Can secure document storage prevent all copying?",
+      "a": "No. Download restrictions can reduce casual copying, but authorised viewers may still take screenshots. Combine them with access controls, staff policies, activity logs and appropriate retention rules."
+    },
+    {
+      "q": "Does an internal system guarantee GDPR compliance?",
+      "a": "No. It can support access control, retention and rights requests, but compliance also depends on lawful processing, organisational procedures and suitable supplier arrangements."
+    }
+  ]
+},
   {
     slug: "why-qa-testing-matters-before-and-after-launch",
     title: "Why QA Testing Matters Before and After Launch",
@@ -338,9 +463,108 @@ export const blogPostsNewest = [...blogPosts].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 
-type Localized = Pick<BlogPost, "title" | "description" | "summary" | "sections" | "faq">;
+type Localized = Pick<BlogPost, "title" | "description" | "summary" | "sections" | "faq" | "cta">;
 
 const el: Record<string, Localized> = {
+"internal-business-systems-teamwork-client-data-security": {
+  "title": "Πώς ένα εσωτερικό εταιρικό σύστημα βελτιώνει τη συνεργασία και προστατεύει τα δεδομένα πελατών",
+  "description": "Πώς ένα εσωτερικό εταιρικό σύστημα συνδέει CRM, εργασίες και ασφαλή αποθήκευση εγγράφων για καλύτερη συνεργασία και προστασία των πληροφοριών πελατών.",
+  "summary": "Ένα εσωτερικό εταιρικό σύστημα προσφέρει στην ομάδα έναν κοινό χώρο για στοιχεία πελατών, εργασίες και έγγραφα. Με σαφείς αρμοδιότητες, πρόσβαση βάσει ρόλων και ελεγμένα μέτρα ασφαλείας, μπορεί να περιορίσει τη διάσπαρτη πληροφορία και να ενισχύσει την προστασία της — χωρίς να έχουν όλοι πρόσβαση σε όλα.",
+  "cta": "Χρειάζεστε ένα εσωτερικό εταιρικό σύστημα, ένα προσαρμοσμένο CRM ή ασφαλή αποθήκευση εγγράφων για την ομάδα σας;",
+  "sections": [
+    {
+      "h": "Ένας κοινός χώρος εργασίας, όχι άλλο ένα σημείο όπου χάνεται η πληροφορία",
+      "p": [
+        "Ένας πελάτης ζητά ενημέρωση. Ο συνάδελφος στις πωλήσεις έχει το τελευταίο email, ο υπεύθυνος έργου ένα υπολογιστικό φύλλο και το απαραίτητο έγγραφο βρίσκεται σε μια παλιά συνομιλία. Δεν σημαίνει ότι κάποιος κάνει λάθος — η πληροφορία όμως είναι διάσπαρτη.",
+        "Ένα εσωτερικό εταιρικό σύστημα είναι μια ιδιωτική εφαρμογή σχεδιασμένη γύρω από τον τρόπο λειτουργίας μιας επιχείρησης. Μπορεί να συνδέει πελάτες, εργασίες, εγκρίσεις και έγγραφα σε έναν κοινό χώρο. Στόχος δεν είναι να προστεθεί άλλο ένα εργαλείο, αλλά να γίνεται ευκολότερος ο εντοπισμός της επόμενης ενέργειας, του υπευθύνου και της σωστής πληροφορίας."
+      ]
+    },
+    {
+      "h": "Πώς ένα εσωτερικό σύστημα διευκολύνει τη συνεργασία",
+      "list": [
+        "Κοινή καρτέλα πελάτη — οι εξουσιοδοτημένοι συνάδελφοι βλέπουν τα σχετικά στοιχεία επικοινωνίας, τις συμφωνημένες απαιτήσεις και την τρέχουσα κατάσταση.",
+        "Σαφής ανάθεση εργασιών — κάθε εργασία έχει υπεύθυνο, προθεσμία και κατάσταση, ώστε η παράδοση σε άλλον συνάδελφο να μη βασίζεται σε υπενθυμίσεις από μνήμης.",
+        "Συνεπείς διαδικασίες — τα αιτήματα, οι εγκρίσεις και η παράδοση ακολουθούν συμφωνημένα βήματα σε όλα τα τμήματα.",
+        "Ενημερωμένα έγγραφα — το ιστορικό εκδόσεων και η κατάσταση έγκρισης βοηθούν την ομάδα να επιλέγει το σωστό αρχείο.",
+        "Χρήσιμες ειδοποιήσεις — οι υπενθυμίσεις συνδέονται με συγκεκριμένη εργασία ή απόφαση, αντί να δημιουργούν άλλη μια ασύνδετη ροή μηνυμάτων."
+      ]
+    },
+    {
+      "h": "CRM και αποθήκευση εγγράφων: συνδεδεμένα, αλλά όχι προσβάσιμα σε όλους",
+      "p": [
+        "Ένα προσαρμοσμένο CRM μπορεί να συνδέει τον πελάτη με ενεργά έργα, επόμενες ενέργειες και σχετικά έγγραφα. Έτσι εξυπηρετεί τις πωλήσεις, τη λειτουργία της επιχείρησης και την υποστήριξη, διατηρώντας διακριτές τις αρμοδιότητες.",
+        "Για παράδειγμα, οι πωλήσεις μπορεί να χρειάζονται στοιχεία επικοινωνίας και την κατάσταση μιας προσφοράς, η ομάδα υλοποίησης οδηγίες παράδοσης και το οικονομικό τμήμα στοιχεία τιμολόγησης. Πρόκειται για ενδεικτική διαδικασία, όχι για περιγραφή συγκεκριμένου πελάτη. Η πρόσβαση πρέπει να αντιστοιχεί στην εργασία που έχει εξουσιοδοτηθεί να κάνει κάθε άτομο.",
+        "Ένας ασφαλής χώρος εγγράφων προσθέτει ελεγχόμενη προβολή, διαχείριση εκδόσεων και καταγραφή ενεργειών. Ο περιορισμός λήψεων μπορεί να μειώσει την ανεξέλεγκτη αντιγραφή, αλλά δεν εμποδίζει τα στιγμιότυπα οθόνης ή την αντιγραφή πληροφοριών από εξουσιοδοτημένο χρήστη. Συμπληρώνει τους ελέγχους πρόσβασης· δεν τους αντικαθιστά."
+      ]
+    },
+    {
+      "h": "Η ασφάλεια των πληροφοριών πελατών ξεκινά από τα δικαιώματα",
+      "p": [
+        "Μια οθόνη σύνδεσης δεν αρκεί για να είναι ένα σύστημα ασφαλές. Η αυθεντικοποίηση επιβεβαιώνει την ταυτότητα, ενώ η εξουσιοδότηση καθορίζει τα επιτρεπόμενα δεδομένα και τις ενέργειες. Το OWASP συνιστά ελάχιστα απαραίτητα δικαιώματα, άρνηση πρόσβασης από προεπιλογή και έλεγχο σε κάθε αίτημα."
+      ],
+      "list": [
+        "Ατομικοί λογαριασμοί και πολυπαραγοντική αυθεντικοποίηση, ιδιαίτερα για προνομιακή πρόσβαση — όχι κοινόχρηστοι κωδικοί.",
+        "Δικαιώματα βάσει ρόλου και εγγραφής — ξεχωριστοί περιορισμοί προβολής, επεξεργασίας, εξαγωγής και διαγραφής όπου χρειάζεται.",
+        "Έλεγχοι στην πλευρά του διακομιστή — η απόκρυψη ενός κουμπιού δεν προστατεύει τα δεδομένα από απευθείας μη εξουσιοδοτημένα αιτήματα.",
+        "Έγκαιρη ανάκληση πρόσβασης όταν κάποιος αποχωρεί ή αλλάζει αρμοδιότητες και περιοδικός έλεγχος δικαιωμάτων.",
+        "Προστατευμένες συνδέσεις, κατάλληλη κρυπτογράφηση και δοκιμασμένη ανάκτηση δεδομένων, σύμφωνα με την ευαισθησία και τον κίνδυνο.",
+        "Αναλογική καταγραφή ενεργειών — καταγράφετε τις σχετικές προσβάσεις και αλλαγές χωρίς περιττά προσωπικά δεδομένα ή μυστικά."
+      ]
+    },
+    {
+      "h": "Η ιδιωτικότητα είναι μέρος της διαδικασίας, όχι ένα κουτάκι",
+      "p": [
+        "Για επιχειρήσεις που επεξεργάζονται προσωπικά δεδομένα στην ΕΕ, συμπεριλαμβανομένης της Ελλάδας, ο GDPR απαιτεί κατάλληλα μέτρα προστασίας. Το άρθρο 32 προβλέπει ασφάλεια ανάλογη του κινδύνου, με εμπιστευτικότητα, διαθεσιμότητα, ανάκτηση και τακτική αξιολόγηση των μέτρων, όπου ενδείκνυται.",
+        "Στην πράξη, ορίστε γιατί χρειάζεται κάθε πεδίο, ποιος μπορεί να το χρησιμοποιεί, για πόσο διατηρείται και πώς αντιμετωπίζονται αιτήματα πρόσβασης, διόρθωσης ή διαγραφής. Μη συλλέγετε ευαίσθητες πληροφορίες μόνο επειδή μια φόρμα το επιτρέπει.",
+        "Το σύστημα μπορεί να υποστηρίξει αυτές τις διαδικασίες, αλλά το λογισμικό δεν εξασφαλίζει αυτόματα συμμόρφωση με τον GDPR. Χρειάζονται επίσης αξιολόγηση των νόμιμων βάσεων, των υποχρεώσεων διατήρησης, των πρακτικών του προσωπικού και των συμφωνιών με προμηθευτές. Το άρθρο παρέχει πρακτική καθοδήγηση σχεδιασμού προϊόντων, όχι νομική συμβουλή."
+      ]
+    },
+    {
+      "h": "Ξεκινήστε από μια πραγματική διαδικασία και μετρήστε τη διαφορά",
+      "p": [
+        "Πριν αναθέσετε μια μεγάλη πλατφόρμα, χαρτογραφήστε μια επαναλαμβανόμενη διαδικασία, όπως αίτημα, προσφορά και παράδοση. Εντοπίστε καθυστερήσεις, επανακαταχώριση δεδομένων και σημεία όπου εμπιστευτικά αρχεία βγαίνουν από ελεγχόμενα κανάλια.",
+        "Έπειτα επιλέξτε το μικρότερο χρήσιμο σύνολο λειτουργιών: καρτέλες πελατών, ανατεθειμένες εργασίες, έναν χώρο εγγράφων και τα απαραίτητα δικαιώματα. Τα υπάρχοντα εμπορικά εργαλεία μπορεί να αρκούν. Ένα προσαρμοσμένο σύστημα έχει περισσότερο νόημα όταν η διαδικασία, οι κανόνες πρόσβασης ή οι διασυνδέσεις δεν καλύπτονται από αυτά."
+      ],
+      "list": [
+        "Συμφωνήστε ρόλους, κριτήρια αποδοχής και κανόνες διατήρησης πριν την ανάπτυξη.",
+        "Ξεκινήστε πιλοτικά με μικρή ομάδα και ρεαλιστικά, μη ευαίσθητα δεδομένα δοκιμών.",
+        "Ελέγξτε επιτρεπόμενες και απαγορευμένες ενέργειες για κάθε ρόλο, μαζί με απευθείας αιτήματα και εξαγωγές.",
+        "Ελέγξτε εκδόσεις εγγράφων, ειδοποιήσεις, προσβασιμότητα και τις συσκευές που χρησιμοποιεί η ομάδα.",
+        "Δοκιμάστε επαναφορά αντιγράφων ασφαλείας και ανάκληση πρόσβασης· επαναλάβετε ελέγχους ασφαλείας και παλινδρόμησης μετά από σχετικές αλλαγές.",
+        "Μετρήστε τον χρόνο παράδοσης εργασιών, τις διπλές καταχωρίσεις, τις χαμένες εργασίες και τον χρόνο εύρεσης εγγράφων πριν και μετά — χωρίς αυθαίρετα ποσοστά βελτίωσης."
+      ]
+    },
+    {
+      "h": "Σχεδιάστε για τους ανθρώπους και προστατεύστε όσα χρειάζονται",
+      "p": [
+        "Τα αποτελεσματικά εσωτερικά συστήματα κάνουν την καθημερινή εργασία σαφέστερη, κρατώντας την πρόσβαση σκόπιμα περιορισμένη. Κάθε μέλος πρέπει να γνωρίζει την επόμενη ενέργεια και να βλέπει όσα χρειάζεται για να την ολοκληρώσει — όχι κάθε καρτέλα πελάτη της εταιρείας.",
+        "Η Greta συνδυάζει ανάλυση απαιτήσεων, ανάπτυξη με υποστήριξη AI και εμπειρία QA με πιστοποίηση ISTQB για τη δημιουργία και τον έλεγχο πρακτικών επιχειρησιακών εργαλείων. Αν η ομάδα σας αντιμετωπίζει διάσπαρτα στοιχεία ή μη ασφαλή διαμοιρασμό εγγράφων, ξεκινήστε από τη διαδικασία και τους κινδύνους και σχεδιάστε το σύστημα γύρω από αυτούς."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Τι είναι ένα εσωτερικό εταιρικό σύστημα;",
+      "a": "Είναι μια ιδιωτική εφαρμογή για τις διαδικασίες μιας επιχείρησης, όπως στοιχεία πελατών, εργασίες, εγκρίσεις και διαχείριση εγγράφων. Συνδέει την εργασία και περιορίζει την πρόσβαση σε εξουσιοδοτημένα άτομα."
+    },
+    {
+      "q": "Πώς ένα προσαρμοσμένο CRM βελτιώνει τη συνεργασία;",
+      "a": "Προσφέρει κοινό ιστορικό πελάτη, σαφή ανάθεση εργασιών και ενημερωμένη κατάσταση έργων στους εξουσιοδοτημένους συναδέλφους. Μπορεί να μειώσει διπλές καταχωρίσεις και να διευκολύνει τις παραδόσεις, εφόσον η ομάδα ενημερώνει τα στοιχεία."
+    },
+    {
+      "q": "Η συγκέντρωση δεδομένων πελατών τα κάνει αυτόματα ασφαλέστερα;",
+      "a": "Όχι. Συγκεντρώνει και τον κίνδυνο. Απαιτούνται ελάχιστα δικαιώματα, κατάλληλη πολυπαραγοντική αυθεντικοποίηση, έλεγχοι πρόσβασης στον διακομιστή, προστατευμένα αντίγραφα ασφαλείας και τακτικές δοκιμές."
+    },
+    {
+      "q": "Η ασφαλής αποθήκευση εγγράφων εμποδίζει κάθε αντιγραφή;",
+      "a": "Όχι. Οι περιορισμοί λήψης μειώνουν την ανεξέλεγκτη αντιγραφή, αλλά οι εξουσιοδοτημένοι χρήστες μπορεί να τραβήξουν στιγμιότυπα οθόνης. Συνδυάστε τους με ελέγχους πρόσβασης, πολιτικές προσωπικού, καταγραφή ενεργειών και κανόνες διατήρησης."
+    },
+    {
+      "q": "Ένα εσωτερικό σύστημα εγγυάται συμμόρφωση με τον GDPR;",
+      "a": "Όχι. Μπορεί να υποστηρίζει πρόσβαση, διατήρηση και αιτήματα δικαιωμάτων, αλλά η συμμόρφωση εξαρτάται και από τη νόμιμη επεξεργασία, τις οργανωτικές διαδικασίες και τις συμφωνίες με προμηθευτές."
+    }
+  ]
+},
   "why-qa-testing-matters-before-and-after-launch": {
     title: "Γιατί ο έλεγχος ποιότητας (QA) είναι σημαντικός πριν και μετά την κυκλοφορία",
     description:
