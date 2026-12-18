@@ -25,7 +25,7 @@ export const dictionaries = {
       workflow: ["Define", "Build", "Test", "Launch"],
       titleA: "ISTQB QA Specialist ",
       titleB: "& AI Product Builder",
-      tagline: "Building production-ready websites & AI tools in 48 hours.",
+      tagline: "Building production-ready websites & AI tools.",
       ctaChat: "Chat with Greta AI",
       ctaProjects: "View Projects",
       stats: [
@@ -268,7 +268,7 @@ export const dictionaries = {
       workflow: ["Σχεδιασμός", "Ανάπτυξη", "Έλεγχος", "Κυκλοφορία"],
       titleA: "Ειδικός QA με πιστοποίηση ISTQB ",
       titleB: "& AI Product Builder",
-      tagline: "Κατασκευάζω έτοιμες για παραγωγή ιστοσελίδες & εργαλεία AI σε 48 ώρες.",
+      tagline: "Κατασκευάζω έτοιμες για παραγωγή ιστοσελίδες & εργαλεία AI.",
       ctaChat: "Μίλησε με το Greta AI",
       ctaProjects: "Δες τα Έργα",
       stats: [
