@@ -2,8 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { Github, Linkedin, Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-import heroBgJpg from "@/assets/hero-bg.jpg";
-import heroBgWebp from "@/assets/hero-bg.webp";
+import backgroundVideo from "@/assets/greta-creative-background.mp4.asset.json";
+import backgroundPoster from "@/assets/greta-creative-background.webp.asset.json";
 const heroIllustration = "/greta-hero.webp";
 const heroIllustrationSm = "/greta-hero-sm.webp";
 const heroIllustrationXs = "/greta-hero-xs.webp";
@@ -110,13 +110,19 @@ export function Hero() {
       </div>
 
       <header className="creative-hero relative isolate overflow-hidden border-b border-border/60">
-        <picture>
-          <source srcSet={heroBgWebp} type="image/webp" />
-          <img src={heroBgJpg} alt="" aria-hidden="true" width={1920} height={1080}
-            decoding="async" className="pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover opacity-30" />
-        </picture>
+        <img src={backgroundPoster.url} alt="" aria-hidden="true" width={1280} height={720}
+          decoding="async" className="pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover opacity-35" />
+        {backgroundEnabled && <video ref={videoRef} src={backgroundVideo.url} poster={backgroundPoster.url}
+          muted loop playsInline preload="none" aria-hidden="true" onError={() => setPlaying(false)}
+          className="pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover opacity-35" />}
         <div className="creative-hero-wash pointer-events-none absolute inset-0 -z-10" aria-hidden="true" />
         <div className="pointer-events-none absolute inset-0 -z-10 grid-lines opacity-20" aria-hidden="true" />
+
+        <button type="button" onClick={toggleBackground}
+          className="absolute bottom-2 right-5 z-20 flex items-center gap-2 rounded-full border border-border bg-background/85 px-3 py-2 text-xs text-muted-foreground transition-colors hover:border-primary hover:text-primary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring">
+          {playing ? <Pause className="size-3" aria-hidden="true" /> : <Play className="size-3" aria-hidden="true" />}
+          {playing ? t.hero.pauseBackground : t.hero.playBackground}
+        </button>
 
 
         <div id="top" className="relative mx-auto max-w-7xl px-5 pb-10 pt-12 sm:px-8 sm:pt-16 lg:pt-20">

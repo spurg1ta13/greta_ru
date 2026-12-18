@@ -3,4 +3,4 @@
 - [x] Projects: show 4 first (CleanUpSKG, Tananger, Neorama, NE*** Files) with Load more
 
 - [x] Bold creative opening: typography, composition and finite entrance animations
-- [ ] Opening background video: AI-generated scene selected; check generation cost and create video
+- [x] Opening background video: generated, optimized and verified with pause/play and reduced-motion support

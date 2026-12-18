@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Suspense, lazy, useEffect, useRef, useState } from "react";
 
-import heroBgWebp from "@/assets/hero-bg.webp";
+import backgroundPoster from "@/assets/greta-creative-background.webp.asset.json";
 
 import { ContactFooter } from "@/components/site/ContactFooter";
 
@@ -200,7 +200,7 @@ export const Route = createFileRoute("/")({
 
     ],
     links: [
-      { rel: "preload", as: "image", href: heroBgWebp, type: "image/webp", fetchPriority: "high" },
+      { rel: "preload", as: "image", href: backgroundPoster.url, type: "image/webp", fetchPriority: "high" },
       { rel: "canonical", href: "https://gretagreta.eu/" },
       { rel: "alternate", hrefLang: "en", href: "https://gretagreta.eu/" },
       { rel: "alternate", hrefLang: "el", href: "https://gretagreta.eu/" },
