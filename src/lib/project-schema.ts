@@ -14,7 +14,7 @@ export const projectSchemas: ProjectSchema[] = [
     name: "CleanUpSKG",
     url: "https://cleanupskg.gr",
     description:
-      "Informational platform for commercial cleaning services in Thessaloniki with an integrated blog and a lead capture flow, built, SEO-optimised and tested by Greta Rusecke.",
+      "Informational platform for commercial cleaning services in Thessaloniki with an integrated blog and a lead capture flow, built, SEO-optimised and tested by Greta.",
     tech: ["TypeScript", "Content Platform", "SEO", "Lead Capture"],
     category: "BusinessApplication",
     datePublished: "2025-01-01",
@@ -24,7 +24,7 @@ export const projectSchemas: ProjectSchema[] = [
     name: "Tananger Dyreklinikk",
     url: "https://tanangerdyreklinikk.no",
     description:
-      "Bilingual (Norwegian/English) veterinary clinic website in Norway with online appointment booking, a full services catalogue, a blog and local business SEO. Built, QA-tested and launched by Greta Rusecke.",
+      "Bilingual (Norwegian/English) veterinary clinic website in Norway with online appointment booking, a full services catalogue, a blog and local business SEO. Built, QA-tested and launched by Greta.",
     tech: ["Bilingual NO/EN", "Online Booking", "SEO", "Responsive QA"],
     category: "BusinessApplication",
     datePublished: "2025-01-01",
@@ -34,7 +34,7 @@ export const projectSchemas: ProjectSchema[] = [
     name: "Neorama",
     url: "https://neorama.org",
     description:
-      "Bilingual (English/Greek) residential development website near Thessaloniki with four home models and transparent pricing, construction specifications, an FAQ, a local SEO blog and a consent-checked enquiry form. Built, QA-tested and launched by Greta Rusecke.",
+      "Bilingual (English/Greek) residential development website near Thessaloniki with four home models and transparent pricing, construction specifications, an FAQ, a local SEO blog and a consent-checked enquiry form. Built, QA-tested and launched by Greta.",
     tech: ["Bilingual EN/EL", "Transparent Pricing", "Lead Capture", "SEO Blog"],
     category: "BusinessApplication",
     datePublished: "2026-09-24",
@@ -44,7 +44,7 @@ export const projectSchemas: ProjectSchema[] = [
     name: "Devcraft",
     url: "https://devcraft.gr",
     description:
-      "Company landing page for Devcraft featuring an interactive AI assistant that handles client support and qualifies incoming enquiries automatically. Designed, built, QA-tested and deployed end to end by Greta Rusecke.",
+      "Company landing page for Devcraft featuring an interactive AI assistant that handles client support and qualifies incoming enquiries automatically. Designed, built, QA-tested and deployed end to end by Greta.",
     tech: ["AI Assistant", "Lovable", "React", "TypeScript", "Tailwind CSS", "Vercel"],
     category: "BusinessApplication",
     datePublished: "2025-01-01",
@@ -54,7 +54,7 @@ export const projectSchemas: ProjectSchema[] = [
     name: "Lotus Bloom",
     url: "https://lotusbloom.gr",
     description:
-      "Beauty salon platform with interactive service menus, transparent pricing and a responsive photo gallery, built and cross-device QA-tested by Greta Rusecke.",
+      "Beauty salon platform with interactive service menus, transparent pricing and a responsive photo gallery, built and cross-device QA-tested by Greta.",
     tech: ["React", "Tailwind CSS", "UX Design", "Responsive QA"],
     category: "LifestyleApplication",
     datePublished: "2025-01-01",
@@ -67,7 +67,7 @@ export const projectJsonLdNodes = [
   {
     "@type": "ItemList",
     "@id": `${BASE}/#projects`,
-    name: "Products built and shipped by Greta Rusecke",
+    name: "Products built and shipped by Greta",
     numberOfItems: projectSchemas.length,
     itemListOrder: "https://schema.org/ItemListOrderAscending",
     itemListElement: projectSchemas.map((project, index) => ({

@@ -1,4 +1,4 @@
-# Greta Rusecke – Portfolio & Services Website
+# Greta – Portfolio & Services Website
 
 This repository contains the source code for my personal portfolio and services platform, hosted live at [gretagreta.eu](https://www.gretagreta.eu). 
 

@@ -2,9 +2,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { useLanguage } from "@/lib/i18n";
 
-const title = "Terms & Conditions — Greta Rusecke";
+const title = "Terms & Conditions — Greta";
 const description =
-  "Terms of use for Greta Rusecke's portfolio site, including the Greta AI assistant and contact form.";
+  "Terms of use for Greta's portfolio site, including the Greta AI assistant and contact form.";
 
 export const Route = createFileRoute("/terms")({
   head: () => ({

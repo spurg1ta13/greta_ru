@@ -19,7 +19,7 @@ import {
 export const Route = createFileRoute("/_authenticated/admin")({
   head: () => ({
     meta: [
-      { title: "Owner dashboard — Greta Rusecke" },
+      { title: "Owner dashboard — Greta" },
       { name: "description", content: "Private dashboard for contact messages and assistant logs." },
       { name: "robots", content: "noindex, nofollow" },
     ],

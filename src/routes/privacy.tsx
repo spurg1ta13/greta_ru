@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { useLanguage } from "@/lib/i18n";
 
-const title = "Privacy Policy — Greta Rusecke";
+const title = "Privacy Policy — Greta";
 const description =
   "How greta's portfolio site handles contact form submissions and Greta AI chat messages.";
 

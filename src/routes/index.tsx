@@ -16,14 +16,14 @@ const GretaChat = lazy(() =>
   import("@/components/site/GretaChat").then((m) => ({ default: m.GretaChat })),
 );
 
-const title = "Greta Rusecke — ISTQB QA Specialist & AI Product Builder";
+const title = "Greta — ISTQB QA Specialist & AI Product Builder";
 const description =
-  "Portfolio of Greta Rusecke: ISTQB certified QA Product Engineer and AI product builder in Thessaloniki. QA strategy, E2E testing and shipped AI-built web products.";
+  "Portfolio of Greta: ISTQB certified QA Product Engineer and AI product builder in Thessaloniki. QA strategy, E2E testing and shipped AI-built web products.";
 
 const person = {
   "@type": "Person",
   "@id": "https://gretagreta.eu/#greta",
-  name: "Greta Rusecke",
+  name: "Greta",
   jobTitle: "QA Product Engineer & AI Product Builder",
   description:
     "ISTQB Certified Tester (Foundation Level) working as a QA Product Engineer and AI product builder in Thessaloniki, Greece.",
@@ -61,10 +61,10 @@ const faq = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Who is Greta Rusecke?",
+      name: "Who is Greta?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Greta Rusecke is an ISTQB Certified QA Specialist and AI product builder based in Thessaloniki, Greece. She works as a QA Product Engineer, owning test strategy and release readiness, and builds and ships AI-assisted web products end to end.",
+        text: "Greta is an ISTQB Certified QA Specialist and AI product builder based in Thessaloniki, Greece. She works as a QA Product Engineer, owning test strategy and release readiness, and builds and ships AI-assisted web products end to end.",
       },
     },
     {
@@ -97,7 +97,7 @@ const faq = {
 const localBusiness = {
   "@type": "ProfessionalService",
   "@id": "https://gretagreta.eu/#business",
-  name: "Greta Rusecke — QA & AI Product Development",
+  name: "Greta — QA & AI Product Development",
   description:
     "Independent QA consulting and AI-assisted product development: test strategy, E2E testing and production-ready web applications.",
   url: "https://gretagreta.eu/",
@@ -120,7 +120,7 @@ const jsonLd = {
     {
       "@type": "WebSite",
       "@id": "https://gretagreta.eu/#website",
-      name: "Greta Rusecke — Portfolio",
+      name: "Greta — Portfolio",
       url: "https://gretagreta.eu/",
       inLanguage: ["en", "el"],
       about: { "@id": "https://gretagreta.eu/#greta" },
@@ -148,18 +148,17 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "Greta Rusecke, ISTQB certified tester, QA specialist Thessaloniki, QA product engineer, AI product builder, test strategy, E2E testing",
+          "Greta, ISTQB certified tester, QA specialist Thessaloniki, QA product engineer, AI product builder, test strategy, E2E testing",
       },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "profile" },
       { property: "og:url", content: "https://gretagreta.eu/" },
-      { property: "og:site_name", content: "Greta Rusecke" },
+      { property: "og:site_name", content: "Greta" },
       { property: "og:locale", content: "en_US" },
       { property: "og:locale:alternate", content: "el_GR" },
       { property: "profile:first_name", content: "Greta" },
-      { property: "profile:last_name", content: "Rusecke" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
@@ -178,7 +177,7 @@ export const Route = createFileRoute("/")({
       { property: "og:image:height", content: "630" },
       {
         property: "og:image:alt",
-        content: "Greta Rusecke — ISTQB QA Specialist & AI Product Builder portfolio preview",
+        content: "Greta — ISTQB QA Specialist & AI Product Builder portfolio preview",
       },
       {
         name: "twitter:image",
@@ -187,7 +186,7 @@ export const Route = createFileRoute("/")({
       },
       {
         name: "twitter:image:alt",
-        content: "Greta Rusecke — ISTQB QA Specialist & AI Product Builder portfolio preview",
+        content: "Greta — ISTQB QA Specialist & AI Product Builder portfolio preview",
       },
 
     ],

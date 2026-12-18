@@ -3,9 +3,9 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { blogPostsNewest, blogUi, localizePost } from "@/lib/blog-posts";
 import { useLanguage } from "@/lib/i18n";
 
-const title = "QA, Security & GDPR Blog — Greta Rusecke";
+const title = "QA, Security & GDPR Blog — Greta";
 const description =
-  "Practical articles on software QA testing, release readiness, penetration testing and GDPR compliance by ISTQB-certified QA specialist Greta Rusecke.";
+  "Practical articles on software QA testing, release readiness, penetration testing and GDPR compliance by ISTQB-certified QA specialist Greta.";
 const url = "https://gretagreta.eu/blog";
 
 export const Route = createFileRoute("/blog/")({
@@ -30,7 +30,7 @@ export const Route = createFileRoute("/blog/")({
           name: title,
           description,
           url,
-          author: { "@type": "Person", "@id": "https://gretagreta.eu/#greta", name: "Greta Rusecke" },
+          author: { "@type": "Person", "@id": "https://gretagreta.eu/#greta", name: "Greta" },
           blogPost: blogPostsNewest.map((p) => ({
             "@type": "BlogPosting",
             headline: p.title,

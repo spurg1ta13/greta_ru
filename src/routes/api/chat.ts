@@ -117,7 +117,7 @@ export const Route = createFileRoute("/api/chat")({
           model: gateway("google/gemini-3.6-flash"),
           system:
             language === "el"
-              ? `${GRETA_SYSTEM_PROMPT}\n\nLANGUAGE: The visitor is browsing the Greek version of the site. Always answer in fluent, natural Greek (keep technical terms such as QA, ISTQB, Jira, React in their common form). If the question is out of scope, reply EXACTLY with: "Είμαι εκπαιδευμένο αποκλειστικά για ερωτήσεις σχετικά με το προφίλ, τα έργα και τις επαγγελματικές δεξιότητες της Greta Rusecke. Ρώτησέ με για την εμπειρία της στο QA ή τα έργα AI της!"`
+              ? `${GRETA_SYSTEM_PROMPT}\n\nLANGUAGE: The visitor is browsing the Greek version of the site. Always answer in fluent, natural Greek (keep technical terms such as QA, ISTQB, Jira, React in their common form). If the question is out of scope, reply EXACTLY with: "Είμαι εκπαιδευμένο αποκλειστικά για ερωτήσεις σχετικά με το προφίλ, τα έργα και τις επαγγελματικές δεξιότητες της Greta. Ρώτησέ με για την εμπειρία της στο QA ή τα έργα AI της!"`
               : GRETA_SYSTEM_PROMPT,
           messages: await convertToModelMessages(uiMessages.slice(-20)),
           onFinish: async ({ text }) => {

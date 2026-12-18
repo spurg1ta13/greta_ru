@@ -15,7 +15,7 @@ export const Route = createFileRoute("/blog/$slug")({
     }
     const { post } = loaderData;
     const url = `https://gretagreta.eu/blog/${post.slug}`;
-    const t = `${post.title} — Greta Rusecke`;
+    const t = `${post.title} — Greta`;
     return {
       meta: [
         { title: t },
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:type", content: "article" },
         { property: "og:url", content: url },
         { property: "article:published_time", content: post.datePublished },
-        { property: "article:author", content: "Greta Rusecke" },
+        { property: "article:author", content: "Greta" },
         { name: "twitter:card", content: "summary" },
       ],
       links: [{ rel: "canonical", href: url }],
@@ -51,7 +51,7 @@ export const Route = createFileRoute("/blog/$slug")({
                 author: {
                   "@type": "Person",
                   "@id": "https://gretagreta.eu/#greta",
-                  name: "Greta Rusecke",
+                  name: "Greta",
                   url: "https://gretagreta.eu/",
                   jobTitle: "ISTQB Certified QA Specialist",
                 },

@@ -1,13 +1,13 @@
-# Greta Rusecke — ISTQB Certified QA Specialist & AI Product Builder
+# Greta — ISTQB Certified QA Specialist & AI Product Builder
 
-> Personal portfolio of Greta Rusecke, an ISTQB Certified Tester (Foundation Level) working as a
+> Personal portfolio of Greta, an ISTQB Certified Tester (Foundation Level) working as a
 > QA Product Engineer and AI product builder in Thessaloniki, Greece. The site is available in
 > English and Greek and includes an AI assistant ("Greta AI") that answers questions about her
 > career, skills and projects.
 
 ## Profile
 
-- Name: Greta Rusecke
+- Name: Greta
 - Role: Technical Product & QA Specialist · AI Product Builder (8+ years in project management, QA and AI-assisted building)
 - Location: Thessaloniki, Greece
 - Languages: Lithuanian (native), English (C1), Russian (B1), Greek (A1)

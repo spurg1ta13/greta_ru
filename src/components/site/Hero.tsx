@@ -59,7 +59,7 @@ export function Hero() {
               href="https://github.com/spurg1ta13"
               target="_blank"
               rel="noreferrer noopener"
-              aria-label="Greta Rusecke on GitHub"
+              aria-label="Greta on GitHub"
               className="grid size-9 place-items-center rounded-lg border border-border text-muted-foreground transition-colors hover:border-primary hover:text-primary"
             >
               <Github className="size-4" />
@@ -68,7 +68,7 @@ export function Hero() {
               href="https://www.linkedin.com/in/gretaruseckeqa"
               target="_blank"
               rel="noreferrer noopener"
-              aria-label="Greta Rusecke on LinkedIn"
+              aria-label="Greta on LinkedIn"
               className="grid size-9 place-items-center rounded-lg border border-border text-muted-foreground transition-colors hover:border-primary hover:text-primary"
             >
               <Linkedin className="size-4" />
@@ -138,7 +138,7 @@ export function Hero() {
               src={heroIllustrationSm}
               srcSet={`${heroIllustrationXs} 480w, ${heroIllustrationSm} 640w, ${heroIllustration} 900w`}
               sizes="(min-width: 1024px) 480px, (min-width: 640px) 60vw, 82vw"
-              alt="Greta Rusecke - ISTQB QA Specialist & AI Product Builder illustration showcasing bug hunting, no-code development, and automation."
+              alt="Greta - ISTQB QA Specialist & AI Product Builder illustration showcasing bug hunting, no-code development, and automation."
               width={900}
               height={1125}
               loading="eager"

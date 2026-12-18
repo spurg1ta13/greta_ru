@@ -179,7 +179,7 @@ export const dictionaries = {
       privacy: [
         {
           h: "Who runs this site",
-          p: "This personal portfolio is maintained by Greta Rusecke (Thessaloniki, Greece). For any privacy question, write to greta@gretagreta.eu.",
+          p: "This personal portfolio is maintained by Greta (Thessaloniki, Greece). For any privacy question, write to greta@gretagreta.eu.",
         },
         {
           h: "What is collected",
@@ -211,7 +211,7 @@ export const dictionaries = {
       terms: [
         {
           h: "1. Purpose of this site",
-          p: "This website presents the professional background, skills and projects of Greta Rusecke. It is informational and does not constitute a service offer or contract.",
+          p: "This website presents the professional background, skills and projects of Greta. It is informational and does not constitute a service offer or contract.",
         },
         {
           h: "2. Greta AI assistant",
@@ -219,7 +219,7 @@ export const dictionaries = {
         },
         {
           h: "3. Intellectual property",
-          p: "The content, design, text and images on this site belong to Greta Rusecke unless stated otherwise. Reuse without written permission is not allowed. Third-party project links remain the property of their respective owners.",
+          p: "The content, design, text and images on this site belong to Greta unless stated otherwise. Reuse without written permission is not allowed. Third-party project links remain the property of their respective owners.",
         },
         {
           h: "4. External links",
@@ -231,7 +231,7 @@ export const dictionaries = {
         },
         {
           h: "6. Liability",
-          p: 'The site is provided "as is" without warranties. Greta Rusecke is not liable for any damage arising from its use.',
+          p: 'The site is provided "as is" without warranties. Greta is not liable for any damage arising from its use.',
         },
         { h: "7. Governing law", p: "These terms are governed by the laws of Greece." },
       ],
@@ -412,7 +412,7 @@ export const dictionaries = {
       privacy: [
         {
           h: "Ποιος διαχειρίζεται τον ιστότοπο",
-          p: "Αυτό το προσωπικό portfolio διατηρείται από την Greta Rusecke (Θεσσαλονίκη, Ελλάδα). Για οποιοδήποτε ζήτημα απορρήτου, γράψε στο greta@gretagreta.eu.",
+          p: "Αυτό το προσωπικό portfolio διατηρείται από την Greta (Θεσσαλονίκη, Ελλάδα). Για οποιοδήποτε ζήτημα απορρήτου, γράψε στο greta@gretagreta.eu.",
         },
         {
           h: "Ποια δεδομένα συλλέγονται",
@@ -444,7 +444,7 @@ export const dictionaries = {
       terms: [
         {
           h: "1. Σκοπός του ιστότοπου",
-          p: "Ο ιστότοπος παρουσιάζει το επαγγελματικό προφίλ, τις δεξιότητες και τα έργα της Greta Rusecke. Έχει ενημερωτικό χαρακτήρα και δεν αποτελεί προσφορά υπηρεσιών ή σύμβαση.",
+          p: "Ο ιστότοπος παρουσιάζει το επαγγελματικό προφίλ, τις δεξιότητες και τα έργα της Greta. Έχει ενημερωτικό χαρακτήρα και δεν αποτελεί προσφορά υπηρεσιών ή σύμβαση.",
         },
         {
           h: "2. Ο βοηθός Greta AI",
@@ -452,7 +452,7 @@ export const dictionaries = {
         },
         {
           h: "3. Πνευματική ιδιοκτησία",
-          p: "Το περιεχόμενο, ο σχεδιασμός, τα κείμενα και οι εικόνες του ιστότοπου ανήκουν στην Greta Rusecke, εκτός αν αναφέρεται διαφορετικά. Η επαναχρησιμοποίηση χωρίς γραπτή άδεια δεν επιτρέπεται. Οι σύνδεσμοι έργων τρίτων παραμένουν ιδιοκτησία των αντίστοιχων κατόχων τους.",
+          p: "Το περιεχόμενο, ο σχεδιασμός, τα κείμενα και οι εικόνες του ιστότοπου ανήκουν στην Greta, εκτός αν αναφέρεται διαφορετικά. Η επαναχρησιμοποίηση χωρίς γραπτή άδεια δεν επιτρέπεται. Οι σύνδεσμοι έργων τρίτων παραμένουν ιδιοκτησία των αντίστοιχων κατόχων τους.",
         },
         {
           h: "4. Εξωτερικοί σύνδεσμοι",
@@ -464,7 +464,7 @@ export const dictionaries = {
         },
         {
           h: "6. Ευθύνη",
-          p: "Ο ιστότοπος παρέχεται «ως έχει», χωρίς εγγυήσεις. Η Greta Rusecke δεν φέρει ευθύνη για οποιαδήποτε ζημία προκύψει από τη χρήση του.",
+          p: "Ο ιστότοπος παρέχεται «ως έχει», χωρίς εγγυήσεις. Η Greta δεν φέρει ευθύνη για οποιαδήποτε ζημία προκύψει από τη χρήση του.",
         },
         {
           h: "7. Εφαρμοστέο δίκαιο",

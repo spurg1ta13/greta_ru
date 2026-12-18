@@ -84,8 +84,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "author", content: "Greta Rusecke" },
-      { property: "og:site_name", content: "Greta Rusecke" },
+      { name: "author", content: "Greta" },
+      { property: "og:site_name", content: "Greta" },
     ],
     links: [
       {

@@ -10,18 +10,18 @@ import { supabase } from "@/integrations/supabase/client";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in — Greta Rusecke" },
+      { title: "Sign in — Greta" },
       {
         name: "description",
         content:
-          "Private owner sign-in for the Greta Rusecke portfolio dashboard, used to review contact messages, assistant chat logs and site activity.",
+          "Private owner sign-in for the Greta portfolio dashboard, used to review contact messages, assistant chat logs and site activity.",
       },
       { name: "robots", content: "noindex, nofollow" },
-      { property: "og:title", content: "Sign in — Greta Rusecke" },
+      { property: "og:title", content: "Sign in — Greta" },
       {
         property: "og:description",
         content:
-          "Private owner sign-in for the Greta Rusecke portfolio dashboard, used to review contact messages, assistant chat logs and site activity.",
+          "Private owner sign-in for the Greta portfolio dashboard, used to review contact messages, assistant chat logs and site activity.",
       },
       { property: "og:type", content: "website" },
     ],

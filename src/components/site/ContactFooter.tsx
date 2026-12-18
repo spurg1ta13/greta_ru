@@ -2,7 +2,7 @@ import { getVisitorId, hasConsent, setConsent as saveConsent } from "@/lib/conse
 import { ForgetMeButton } from "@/components/site/ForgetMeButton";
 import { Link } from "@tanstack/react-router";
 import { Download, Github, Linkedin, Mail, Phone } from "lucide-react";
-import cvAsset from "@/assets/Greta_Rusecke_CV-2.pdf.asset.json";
+import cvAsset from "@/assets/GretaGreta_CV.pdf.asset.json";
 import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { z } from "zod";
@@ -166,7 +166,7 @@ export function ContactFooter() {
               <Button asChild variant="outlineSignal" className="gap-2">
                 <a
                   href={cvAsset.url}
-                  download="Greta_Rusecke_CV.pdf"
+                  download="GretaGreta_CV.pdf"
                   onClick={() => {
                     const track = (event: "click" | "completed") =>
                       fetch("/api/public/cv-download", {
@@ -290,7 +290,7 @@ export function ContactFooter() {
         </div>
 
         <div className="mt-16 grid min-w-0 grid-cols-1 gap-4 border-t border-border pt-8 text-xs text-muted-foreground lg:flex lg:items-center lg:justify-between lg:gap-6">
-          <p className="min-w-0 leading-relaxed">© {new Date().getFullYear()} Greta Rusecke. {t.contact.rights}</p>
+          <p className="min-w-0 leading-relaxed">© {new Date().getFullYear()} Greta. {t.contact.rights}</p>
           <nav className="grid min-w-0 grid-cols-2 items-start gap-x-6 gap-y-1 text-left [&>button]:min-h-11 [&>button]:min-w-0 [&>button]:text-left [&>button]:leading-relaxed sm:flex sm:flex-wrap sm:items-center sm:gap-x-6 lg:shrink-0">
             <Link to="/blog" className="flex min-h-11 min-w-0 items-center leading-relaxed hover:text-primary">
               Blog
