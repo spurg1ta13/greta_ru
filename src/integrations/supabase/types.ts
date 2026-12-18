@@ -28,6 +28,7 @@ export type Database = {
           session_id: string
           visitor_id: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           content: string
@@ -67,6 +68,7 @@ export type Database = {
           source: string
           visitor_id: string
         }
+        ComputedFields: never
         Insert: {
           country?: string | null
           created_at?: string
@@ -101,6 +103,7 @@ export type Database = {
           name: string
           visitor_id: string | null
         }
+        ComputedFields: never
         Insert: {
           consent_at?: string | null
           consent_given?: boolean
@@ -137,6 +140,7 @@ export type Database = {
           region: string | null
           visitor_id: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           country?: string | null
@@ -173,6 +177,7 @@ export type Database = {
           region: string | null
           visitor_id: string
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           country?: string | null
