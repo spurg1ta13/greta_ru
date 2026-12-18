@@ -26,8 +26,12 @@ export function Hero() {
     <>
       <div className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-md">
         <nav className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
-          <a href="#top" className="font-display text-sm font-bold tracking-tight sm:text-base">
-            Greta<span className="text-gradient">.Rusecke</span>
+          <a
+            href="#top"
+            aria-label="GretaGreta"
+            className="shrink-0 rounded-md font-display text-lg font-bold tracking-[-0.04em] outline-hidden transition-opacity hover:opacity-80 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background sm:text-xl"
+          >
+            <span className="text-foreground">Greta</span><span className="text-gradient">Greta</span>
           </a>
           <ul className="hidden items-center gap-7 text-sm text-muted-foreground md:flex">
             {links.map((link) => (
