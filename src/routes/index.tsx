@@ -18,7 +18,7 @@ const GretaChat = lazy(() =>
 
 const title = "Greta — ISTQB QA Specialist & AI Product Builder";
 const description =
-  "Portfolio of Greta: ISTQB certified QA Product Engineer and AI product builder in Thessaloniki. QA strategy, E2E testing and shipped AI-built web products.";
+  "Meet Greta: ISTQB-certified QA specialist and AI product builder in Thessaloniki. 8+ years across product delivery, software testing and live web products.";
 
 const person = {
   "@type": "Person",
@@ -26,7 +26,7 @@ const person = {
   name: "Greta",
   jobTitle: "QA Product Engineer & AI Product Builder",
   description:
-    "ISTQB Certified Tester (Foundation Level) working as a QA Product Engineer and AI product builder in Thessaloniki, Greece.",
+    "Greta is an ISTQB-certified QA specialist and AI product builder based in Thessaloniki, Greece, with 8+ years across IT project management, software testing and product delivery. She builds, tests and launches websites and applications independently.",
   email: "mailto:greta@gretagreta.eu",
   telephone: "+306975835277",
   url: "https://gretagreta.eu/",
@@ -51,7 +51,7 @@ const person = {
   },
   seeks: {
     "@type": "Demand",
-    name: "Career opportunities and custom product development projects",
+    name: "Custom product development projects",
   },
 };
 
@@ -64,7 +64,7 @@ const faq = {
       name: "Who is Greta?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Greta is an ISTQB Certified QA Specialist and AI product builder based in Thessaloniki, Greece. She works as a QA Product Engineer, owning test strategy and release readiness, and builds and ships AI-assisted web products end to end.",
+        text: person.description,
       },
     },
     {
@@ -80,7 +80,7 @@ const faq = {
       name: "What projects has Greta built?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Her shipped products include Devcraft, Lotus Bloom and CleanUpSKG — web applications she designed, built and tested herself using AI-assisted development.",
+        text: "Her live products include CleanUpSKG, Tananger Dyreklinikk, Neorama, NE*** Files storage secure system, Devcraft and Lotus Bloom. She builds, tests and launches websites and applications independently.",
       },
     },
     {
@@ -88,7 +88,7 @@ const faq = {
       name: "Is Greta available for work?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. She is open to career opportunities and custom product development, and can be reached through the contact form on this site or at greta@gretagreta.eu.",
+        text: "Yes. She is open to custom product development, and can be reached through the contact form on this site or at greta@gretagreta.eu.",
       },
     },
   ],
@@ -133,7 +133,16 @@ const jsonLd = {
       description,
       isPartOf: { "@id": "https://gretagreta.eu/#website" },
       mainEntity: { "@id": "https://gretagreta.eu/#greta" },
-      hasPart: { "@id": "https://gretagreta.eu/#projects" },
+      hasPart: [{ "@id": "https://gretagreta.eu/#about" }, { "@id": "https://gretagreta.eu/#projects" }],
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://gretagreta.eu/#about",
+      name: "About Greta — QA Specialist & AI Product Builder",
+      description: person.description,
+      inLanguage: ["en", "el"],
+      about: { "@id": "https://gretagreta.eu/#greta" },
+      isPartOf: { "@id": "https://gretagreta.eu/#profilepage" },
     },
     faq,
     ...projectJsonLdNodes,

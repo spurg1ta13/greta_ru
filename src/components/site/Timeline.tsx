@@ -1,6 +1,5 @@
 import { Award, Bot, ClipboardCheck, Globe, KanbanSquare } from "lucide-react";
 
-import { Reveal } from "@/components/site/Reveal";
 import { useLanguage } from "@/lib/i18n";
 
 const icons = [KanbanSquare, ClipboardCheck, Bot];
@@ -10,24 +9,30 @@ export function Timeline() {
   const steps = t.about.steps.map((step, i) => ({ ...step, icon: icons[i]! }));
 
   return (
-    <section id="about" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24">
-      <Reveal>
+    <section id="about" aria-labelledby="about-heading" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24">
+      <div className="panel border-primary/30 p-6 sm:p-10">
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">{t.about.eyebrow}</p>
-        <h2 className="mt-4 max-w-3xl text-3xl font-bold sm:text-4xl">
+        <h2 id="about-heading" className="mt-4 max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl">
           {t.about.heading}
         </h2>
-        <p className="mt-4 max-w-2xl text-muted-foreground">
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-foreground">
           {t.about.lead}
         </p>
-        <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-border/70 bg-surface/60 px-3 py-1.5 text-xs text-muted-foreground">
-          <Globe className="size-3.5 text-primary" />
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">{t.about.approach}</p>
+        <ul className="mt-6 flex flex-wrap gap-3" aria-label={t.about.eyebrow}>
+          {t.about.highlights.map((highlight) => (
+            <li key={highlight} className="rounded-lg border border-primary/25 bg-primary/5 px-3 py-2 text-sm font-medium text-foreground">{highlight}</li>
+          ))}
+        </ul>
+        <p className="mt-6 flex max-w-3xl items-start gap-3 text-sm leading-relaxed text-muted-foreground">
+          <Globe className="mt-1 size-4 shrink-0 text-primary" aria-hidden="true" />
           {t.about.globalReach}
         </p>
-      </Reveal>
+      </div>
 
       <ol className="relative mt-14 space-y-8 border-l border-border pl-6 sm:pl-10">
-        {steps.map((step, i) => (
-          <Reveal as="li" key={step.role} delay={i * 120} className="relative">
+        {steps.map((step) => (
+          <li key={step.role} className="relative">
             <span
               className="absolute -left-[31px] top-6 grid size-6 place-items-center rounded-full border border-border bg-surface sm:-left-[47px]"
               aria-hidden="true"
@@ -53,11 +58,11 @@ export function Timeline() {
                 ))}
               </ul>
             </article>
-          </Reveal>
+          </li>
         ))}
       </ol>
 
-      <Reveal delay={300}>
+      <div>
         <div className="mt-10 panel p-6 sm:p-8">
           <div className="flex items-center gap-3">
             <span className="grid size-8 place-items-center rounded-full border border-border bg-surface">
@@ -76,7 +81,7 @@ export function Timeline() {
             ))}
           </ul>
         </div>
-      </Reveal>
+      </div>
     </section>
   );
 }

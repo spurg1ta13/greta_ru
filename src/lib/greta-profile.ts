@@ -16,7 +16,7 @@ LinkedIn and GitHub exist but are never mentioned as links — name them only if
 Languages: Lithuanian (native), English C1, Russian B1, Greek A1 (beginner).
 Education: Vilnius University, Lithuania — Bachelor's in Business Administration (2011-2016).
 
-SUMMARY: Greta takes products from idea to a reliable launch. 8+ years across project management, quality assurance and, more recently, hands-on building with AI tools. In small teams she is the one person who clarifies requirements, builds the first working version, tests it properly and catches what would otherwise break in production. Live products shipped solo. She is looking for a startup or product team where one person covering product, build and quality is an advantage, and is open to custom product development.
+SUMMARY: Greta is an ISTQB-certified QA specialist and AI product builder based in Thessaloniki, Greece. With 8+ years across IT project management, software testing and product delivery, she connects business needs with the details that make websites and applications reliable. From clear requirements to a live product, she brings building and quality assurance together: React and TypeScript development, cross-device testing, accessibility, technical SEO and privacy-conscious user flows. Her work spans SaaS, ERP, CRM and e-commerce, as well as live websites and tools she has built, tested and launched independently. She is open to custom product development.
 
 WHAT SHE BRINGS
 - Product thinking: turns vague business needs into clear requirements, user flows and priorities; reduces ambiguity before sprint planning.

@@ -17,6 +17,19 @@
 - LinkedIn: https://www.linkedin.com/in/gretaruseckeqa
 - GitHub: https://github.com/spurg1ta13
 
+## About Greta
+
+Greta is an ISTQB-certified QA specialist and AI product builder based in Thessaloniki,
+Greece. With 8+ years across IT project management, software testing and product delivery,
+she connects business needs with the details that make websites and applications reliable.
+From clear requirements to a live product, she combines React and TypeScript development,
+cross-device testing, accessibility, technical SEO and privacy-conscious user flows.
+Her experience spans SaaS, ERP, CRM and e-commerce, alongside live websites and tools
+she has built, tested and launched independently.
+
+The [About section](https://gretagreta.eu/#about) contains her introduction, career timeline
+and certifications on the home page.
+
 ## Career summary
 
 - IT Project Manager (2016–2018) — coordinated delivery teams, requirements and release planning.
@@ -55,7 +68,7 @@ Worked with cross-functional teams and B2B clients across the USA, UK, Spain, La
 
 ## Contact
 
-Greta is open to career opportunities and custom product development. Enquiries can be sent
+Greta is open to custom product development. Enquiries can be sent
 through the contact form on the home page or by email to greta@gretagreta.eu.
 
 
