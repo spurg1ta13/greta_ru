@@ -30,7 +30,7 @@ export const dictionaries = {
     about: {
       eyebrow: "01 / About",
       heading: "Your idea. Built with purpose. Tested for real life.",
-      lead: "I’m Greta — an ISTQB-certified QA specialist and AI product builder based in Thessaloniki, Greece. With 8+ years across IT project management, software testing and product delivery, I connect business needs with the details that make a website or application reliable.",
+      lead: "I’m Greta — an ISTQB-certified QA specialist and AI product builder based in Thessaloniki, Greece. With 8+ years across IT project management, software testing and product delivery, I work on international projects with cross-functional teams and B2B clients across Europe, the USA and New Zealand — connecting business needs with the details that make a website or application reliable.",
       approach: "From clear requirements to a live product, I bring building and quality assurance together: React and TypeScript development, cross-device testing, accessibility, technical SEO and privacy-conscious user flows. My work spans SaaS, ERP, CRM and e-commerce — and live websites and tools I’ve built, tested and launched independently.",
       highlights: ["8+ years across product delivery & QA", "ISTQB Certified Tester", "Live products built & tested independently"],
       globalReach: "Worked with cross-functional teams & B2B clients across the USA, UK, Spain, Latvia, Lithuania, Norway & New Zealand.",
@@ -265,7 +265,7 @@ export const dictionaries = {
       eyebrow: "01 / Προφίλ",
       heading:
         "Η ιδέα σου. Με ουσιαστική υλοποίηση. Δοκιμασμένη στην πράξη.",
-      lead: "Είμαι η Greta — ειδικός στη διασφάλιση ποιότητας λογισμικού με πιστοποίηση ISTQB και δημιουργός ψηφιακών προϊόντων με εργαλεία AI, με έδρα τη Θεσσαλονίκη. Με πάνω από 8 χρόνια εμπειρίας στη διαχείριση έργων IT, στον έλεγχο λογισμικού και στην παράδοση προϊόντων, συνδέω τις ανάγκες της επιχείρησης με τις λεπτομέρειες που κάνουν μια ιστοσελίδα ή εφαρμογή αξιόπιστη.",
+      lead: "Είμαι η Greta — ειδικός στη διασφάλιση ποιότητας λογισμικού με πιστοποίηση ISTQB και δημιουργός ψηφιακών προϊόντων με εργαλεία AI, με έδρα τη Θεσσαλονίκη. Με πάνω από 8 χρόνια εμπειρίας στη διαχείριση έργων IT, στον έλεγχο λογισμικού και στην παράδοση προϊόντων, εργάζομαι σε διεθνή έργα με διαλειτουργικές ομάδες και B2B πελάτες στην Ευρώπη, στις ΗΠΑ και στη Νέα Ζηλανδία — συνδέοντας τις ανάγκες της επιχείρησης με τις λεπτομέρειες που κάνουν μια ιστοσελίδα ή εφαρμογή αξιόπιστη.",
       approach: "Από τις σαφείς απαιτήσεις μέχρι ένα προϊόν σε λειτουργία, συνδυάζω την ανάπτυξη με τη διασφάλιση ποιότητας: React και TypeScript, έλεγχο σε διαφορετικές συσκευές, προσβασιμότητα, τεχνικό SEO και ροές χρήσης με σεβασμό στην ιδιωτικότητα. Η εμπειρία μου καλύπτει SaaS, ERP, CRM και ηλεκτρονικό εμπόριο, καθώς και ιστοσελίδες και εργαλεία που έχω υλοποιήσει, ελέγξει και θέσει σε λειτουργία ανεξάρτητα.",
       highlights: ["8+ χρόνια στην παράδοση προϊόντων και στο QA", "Πιστοποίηση ISTQB Certified Tester", "Προϊόντα σε λειτουργία με ανεξάρτητη υλοποίηση και έλεγχο"],
       globalReach: "Συνεργάστηκε με διαλειτουργικές ομάδες και B2B πελάτες στις ΗΠΑ, ΗΒ, Ισπανία, Λετονία, Λιθουανία, Νορβηγία και Νέα Ζηλανδία.",

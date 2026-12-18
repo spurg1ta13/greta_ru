@@ -21,7 +21,9 @@
 
 Greta is an ISTQB-certified QA specialist and AI product builder based in Thessaloniki,
 Greece. With 8+ years across IT project management, software testing and product delivery,
-she connects business needs with the details that make websites and applications reliable.
+she works on international projects with cross-functional teams and B2B clients across
+Europe, the USA and New Zealand, connecting business needs with the details that make
+websites and applications reliable.
 From clear requirements to a live product, she combines React and TypeScript development,
 cross-device testing, accessibility, technical SEO and privacy-conscious user flows.
 Her experience spans SaaS, ERP, CRM and e-commerce, alongside live websites and tools

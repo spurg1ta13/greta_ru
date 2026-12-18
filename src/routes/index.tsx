@@ -26,7 +26,7 @@ const person = {
   name: "Greta",
   jobTitle: "QA Product Engineer & AI Product Builder",
   description:
-    "Greta is an ISTQB-certified QA specialist and AI product builder based in Thessaloniki, Greece, with 8+ years across IT project management, software testing and product delivery. She builds, tests and launches websites and applications independently.",
+    "Greta is an ISTQB-certified QA specialist and AI product builder based in Thessaloniki, Greece, with 8+ years across IT project management, software testing and product delivery. She works on international projects with cross-functional teams and B2B clients across Europe, the USA and New Zealand, and builds, tests and launches websites and applications independently.",
   email: "mailto:greta@gretagreta.eu",
   telephone: "+306975835277",
   url: "https://gretagreta.eu/",
