@@ -305,14 +305,6 @@ export function ContactFooter() {
           </nav>
         </div>
 
-        <div className="mt-10 text-center">
-          <a
-            href="https://gretagreta.eu/"
-            className="inline-block max-w-full font-mono text-[11px] font-medium uppercase leading-relaxed tracking-normal text-muted-foreground transition-colors hover:text-primary sm:tracking-[0.25em]"
-          >
-            Powered by <span className="text-gradient">gretagreta.eu</span>
-          </a>
-        </div>
       </div>
     </footer>
   );
